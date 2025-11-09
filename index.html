@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javaScript</title>
+</head>
+<style>
+    /* Reset some defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Page background */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 80px;
+  color: #333;
+}
+
+/* Title */
+h1 {
+  color: #fff;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+/* Input and button container */
+#input {
+  width: 250px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+
+#input:focus {
+  box-shadow: 0 0 5px #667eea;
+}
+
+/* Add Todo button */
+#addBtn {
+  padding: 10px 20px;
+  background: #667eea;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+#addBtn:hover {
+  background: #5a67d8;
+}
+
+/* Todo list */
+ol {
+  list-style: none;
+  width: 320px;
+  margin-top: 25px;
+  padding: 0;
+}
+
+/* Each todo item */
+ol li {
+  background: #fff;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+ol li:hover {
+  background: #f0f0ff;
+}
+
+/* Completed todo */
+.completed {
+  text-decoration: line-through;
+  color: gray;
+  background: #e6e6e6;
+}
+
+/* Delete button */
+.delete-btn {
+  background: #ff4b5c;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: #e03e4e;
+}
+
+</style>
+<body>
+    <h1>hello world</h1>
+    <input type="text" id="input" placeholder="Add to todo">
+    <button id="addBtn" onclick="addTodo()">Add Todo</button>
+    <ol id="ol"></ol>
+    <script src="./app.js"></script>
+</body>
+</html>
