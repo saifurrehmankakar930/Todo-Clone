@@ -1,7 +1,4 @@
-// console.log("khushal khan");
-// console.log(233);
-// console.log(true);
-// var name = "khushal";
+
 
 const input = document.querySelector('#input');
 const addBtn = document.querySelector('#addBtn');
@@ -35,6 +32,7 @@ function editTodo(index) {
     renderTodos();
   }
 }
+
 
 
 
